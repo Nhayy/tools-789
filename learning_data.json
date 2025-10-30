@@ -1,0 +1,97 @@
+{
+  "cau_bet": {
+    "total": 0,
+    "correct": 0,
+    "confidence_adjustment": 0
+  },
+  "cau_dao_1_1": {
+    "total": 0,
+    "correct": 0,
+    "confidence_adjustment": 0
+  },
+  "cau_1_2": {
+    "total": 0,
+    "correct": 0,
+    "confidence_adjustment": 0
+  },
+  "cau_2_2": {
+    "total": 0,
+    "correct": 0,
+    "confidence_adjustment": 0
+  },
+  "cau_4_4": {
+    "total": 0,
+    "correct": 0,
+    "confidence_adjustment": 0
+  },
+  "nhip_nghieng_5": {
+    "total": 0,
+    "correct": 0,
+    "confidence_adjustment": 0
+  },
+  "nhip_nghieng_7": {
+    "total": 5,
+    "correct": 2,
+    "confidence_adjustment": -5
+  },
+  "cau_3_2_1": {
+    "total": 0,
+    "correct": 0,
+    "confidence_adjustment": 0
+  },
+  "cau_1_2_3": {
+    "total": 0,
+    "correct": 0,
+    "confidence_adjustment": 0
+  },
+  "chu_ky_3": {
+    "total": 0,
+    "correct": 0,
+    "confidence_adjustment": 0
+  },
+  "chu_ky_tai": {
+    "total": 0,
+    "correct": 0,
+    "confidence_adjustment": 0
+  },
+  "chu_ky_xiu": {
+    "total": 0,
+    "correct": 0,
+    "confidence_adjustment": 0
+  },
+  "cong_thuc_xuc_xac": {
+    "total": 0,
+    "correct": 0,
+    "confidence_adjustment": 0
+  },
+  "dao_don_gian": {
+    "total": 0,
+    "correct": 0,
+    "confidence_adjustment": 0
+  },
+  "phan_tich_10_van": {
+    "total": 0,
+    "correct": 0,
+    "confidence_adjustment": 0
+  },
+  "cau_lech_tai_xiu": {
+    "total": 0,
+    "correct": 0,
+    "confidence_adjustment": 0
+  },
+  "fibonacci": {
+    "total": 0,
+    "correct": 0,
+    "confidence_adjustment": 0
+  },
+  "xu_huong_manh": {
+    "total": 0,
+    "correct": 0,
+    "confidence_adjustment": 0
+  },
+  "phan_tich_tong": {
+    "total": 0,
+    "correct": 0,
+    "confidence_adjustment": 0
+  }
+}
